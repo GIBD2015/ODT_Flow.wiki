@@ -17,7 +17,7 @@ http://gis.cas.sc.edu/GeoAnalytics/REST?operation=od_by_place&odt_cube=twitter_o
 ## operation 
 od_by_place
 ## odt_cube: 
-The ODT data cube to be queried. See the available cubes below. 
+The ODT data cube to be queried. See the available cubes below. sg indicates SafeGraph-derived population flows, twitter indicates Twitter-derived population flows. 
 * sg_od_2019_state
 * sg_od_2020_state
 * sg_od_2021_state
@@ -35,7 +35,7 @@ The ODT data cube to be queried. See the available cubes below.
 * twitter_od_2020_county
 
 ## place
-* The selected place id for the query. 
+The selected place id for the query. 
 * For US county, use five-digit county FIPS as the place id; 
 * For US state, use two-digit state FIPS; 
 * For world countries/territories, use the ISO code (e.g., USA, ITA).  
