@@ -118,9 +118,9 @@ http://gis.cas.sc.edu/GeoAnalytics/REST?operation=od_daily_movement_by_place&odt
 ## od_daily_movement 
 Return the daily movements for all places of a specific geographic level (currently return intra movement).
 
-http://localhost:8080/GeoAnalytics/REST?operation=od_daily_movement&odt_cube=twitter_world_country&begin=11/01/2019&end=03/10/2020
+http://gis.cas.sc.edu/GeoAnalytics/REST?operation=od_daily_movement&odt_cube=twitter_world_country&begin=11/01/2019&end=03/10/2020
 
-http://localhost:8080/GeoAnalytics/REST?operation=od_daily_movement&odt_cube=sg_us_county&begin=01/02/2019&end=02/01/2019
+http://gis.cas.sc.edu/GeoAnalytics/REST?operation=od_daily_movement&odt_cube=sg_us_county&begin=01/02/2019&end=02/01/2019
 
 ## od_extract_data
 Return the selected OD flows in either temporally aggregated format or daily format. 
