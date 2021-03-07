@@ -10,7 +10,7 @@ Return the daily inter-unit movements between the selected units and other units
 (Corresponding to the Daily Cross-unit Movements function in the Explorer).
 
 ## od_daily_movement
-Return the daily movements for all places of a specific geographic level.
+Return the daily movements for all places of a specific geographic level (currently return intra movement).
 Supported geographic levels (odt_cube) and time periods for this API include:
 
 * sg_us_state
@@ -101,6 +101,7 @@ http://gis.cas.sc.edu/GeoAnalytics/REST?operation=od_by_place&odt_cube=sg_od_202
 http://gis.cas.sc.edu/GeoAnalytics/REST?operation=od_by_place&odt_cube=twitter_od_2020_country_first_admin&place=USA.41_1&begin=01/01/2020&end=03/10/2020&direction=outflow
 
 ## od_daily_movement_by_place
+Return the daily inter-unit movements between the selected units and other units or the selected unit’s daily intra-unit movements. 
 
 http://gis.cas.sc.edu/GeoAnalytics/REST?operation=od_daily_movement_by_place&odt_cube=twitter_od_2020_county&place=12086&direction=both 
 
@@ -115,11 +116,14 @@ http://gis.cas.sc.edu/GeoAnalytics/REST?operation=od_daily_movement_by_place&odt
 http://gis.cas.sc.edu/GeoAnalytics/REST?operation=od_daily_movement_by_place&odt_cube=twitter_od_2020_country&place=ITA&direction=intra
 
 ## od_daily_movement 
+Return the daily movements for all places of a specific geographic level (currently return intra movement).
 
 http://localhost:8080/GeoAnalytics/REST?operation=od_daily_movement&odt_cube=twitter_world_country&begin=11/01/2019&end=03/10/2020
+
 http://localhost:8080/GeoAnalytics/REST?operation=od_daily_movement&odt_cube=sg_us_county&begin=01/02/2019&end=02/01/2019
 
 ## od_extract_data
+Return the selected OD flows in either temporally aggregated format or daily format. 
 
 http://gis.cas.sc.edu/GeoAnalytics/REST?operation=od_extract_data&odt_cube=twitter_od_2019_county&begin=01/01/2019&end=01/10/2019&bbox=20.19346,49.33148,-125.19531,-64.10156&type=aggregated 
 
@@ -130,6 +134,7 @@ http://gis.cas.sc.edu/GeoAnalytics/REST?operation=od_extract_data&odt_cube= twit
 http://gis.cas.sc.edu/GeoAnalytics/REST?operation=od_extract_data&odt_cube=sg_od_2019_state&begin=12/01/2019&end=12/05/2019&bbox=-90,90,-180,180&type=daily
 
 ## od_download_url
+Same as od_extract_data, but returns a download URL and number of records instead of directly returning the csv data. 
 
 http://gis.cas.sc.edu/GeoAnalytics/REST?operation=od_download_url&odt_cube=twitter_od_2020_county&begin=01/01/2020&end=01/10/2020&bbox=20.19346,49.33148,-125.19531,-64.10156&type=daily 
 
