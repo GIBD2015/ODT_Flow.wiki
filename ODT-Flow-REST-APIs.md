@@ -101,7 +101,7 @@ http://gis.cas.sc.edu/GeoAnalytics/REST?operation=od_by_place&odt_cube=sg_od_202
 http://gis.cas.sc.edu/GeoAnalytics/REST?operation=od_by_place&odt_cube=twitter_od_2020_country_first_admin&place=USA.41_1&begin=01/01/2020&end=03/10/2020&direction=outflow
 
 ## od_daily_movement_by_place
-Return the daily inter-unit movements between the selected units and other units or the selected unit’s daily intra-unit movements. 
+Return the daily inter-unit movements between the selected unit and other units or the selected unit’s daily intra-unit movements. 
 
 http://gis.cas.sc.edu/GeoAnalytics/REST?operation=od_daily_movement_by_place&odt_cube=twitter_od_2020_county&place=12086&direction=both 
 
