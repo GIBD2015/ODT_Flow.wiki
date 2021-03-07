@@ -43,6 +43,8 @@ Return the selected OD flows in either temporally aggregated format or daily for
 ## od_download_url
 Same as od_extract_data, but returns a download URL and number of records instead of directly returning the csv data. (Corresponding to the Download function in the Explorer).
 
+# API Parameters
+
 ## odt_cube 
 The ODT data cube to be queried. See the available cubes below. sg indicates SafeGraph-derived population flows, twitter indicates Twitter-derived population flows. 
 * sg_od_2019_state
