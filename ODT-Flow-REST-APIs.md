@@ -129,7 +129,7 @@ http://gis.cas.sc.edu/GeoAnalytics/REST?operation=od_extract_data&odt_cube=twitt
 
 http://gis.cas.sc.edu/GeoAnalytics/REST?operation=od_extract_data&odt_cube=twitter_od_2020_country&begin=01/01/2020&end=01/10/2020&bbox=-90,90,-180,180&type=daily 
 
-http://gis.cas.sc.edu/GeoAnalytics/REST?operation=od_extract_data&odt_cube= twitter_od_2020_country_first_admin&begin=01/01/2020&end=03/15/2020&bbox=-90,90,-180,180&type=aggregated 
+http://gis.cas.sc.edu/GeoAnalytics/REST?operation=od_extract_data&odt_cube=twitter_od_2020_country_first_admin&begin=01/01/2020&end=03/15/2020&bbox=-90,90,-180,180&type=aggregated 
 
 http://gis.cas.sc.edu/GeoAnalytics/REST?operation=od_extract_data&odt_cube=sg_od_2019_state&begin=12/01/2019&end=12/05/2019&bbox=-90,90,-180,180&type=daily
 
