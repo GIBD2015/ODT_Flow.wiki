@@ -25,7 +25,7 @@ Return the daily inter-unit movements between the selected units and other units
 
 ## od_daily_movement
 Return the daily movements for all places of a specific geographic level.
-Supported geographic levels for this operation: 
+Supported geographic levels and time periods for this API include:
 
 * sg_us_state
 * sg_us_county
