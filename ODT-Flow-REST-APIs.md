@@ -68,7 +68,7 @@ The selected place id for the query.
 * For US county, use five-digit county FIPS as the place id; 
 * For US state, use two-digit state FIPS; 
 * For world countries/territories, use the ISO code (e.g., USA, ITA).  
-* For world countries/territories first-level subdivisions, use ISO code (e.g., USA.41_1). 
+* For the first-level subdivisions of world countries/territories, use ISO code (e.g., USA.41_1). 
 
 ## direction 
 Indicates the flow direction. Possible values: 
