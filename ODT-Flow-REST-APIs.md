@@ -6,8 +6,8 @@ Each API performs a specific task such as aggregate the flows for a selected pla
 Return the aggregated movement between the selected place and other places. (Corresponding to the Choropleth Map function in the Explorer).
 
 ## API od_daily_movement_by_place
-Return the daily inter-unit movements between the selected units and other units or the selected unit’s daily intra-unit movements. 
-(Corresponding to the Daily Cross-unit Movements function in the Explorer).
+Return the daily inter-unit movements between the selected place and other places or the selected place's daily intra-unit movements. 
+(Corresponding to the Daily Movements function in the Explorer).
 
 ## API: od_daily_movement
 Return the daily movements for all places of a specific geographic level (currently return intra movement).
@@ -101,7 +101,7 @@ http://gis.cas.sc.edu/GeoAnalytics/REST?operation=od_by_place&odt_cube=sg_od_202
 http://gis.cas.sc.edu/GeoAnalytics/REST?operation=od_by_place&odt_cube=twitter_od_2020_country_first_admin&place=USA.41_1&begin=01/01/2020&end=03/10/2020&direction=outflow
 
 ## od_daily_movement_by_place
-Return the daily inter-unit movements between the selected unit and other units or the selected unit’s daily intra-unit movements. 
+Return the daily inter-unit movements between the selected place and other places or the selected place's daily intra-unit movements. 
 
 http://gis.cas.sc.edu/GeoAnalytics/REST?operation=od_daily_movement_by_place&odt_cube=twitter_od_2020_county&place=12086&direction=both 
 
