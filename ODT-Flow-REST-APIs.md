@@ -11,7 +11,7 @@ Return the daily inter-unit movements between the selected units and other units
 
 ## od_daily_movement
 Return the daily movements for all places of a specific geographic level.
-Supported geographic levels and time periods for this API include:
+Supported geographic levels (odt_cube) and time periods for this API include:
 
 * sg_us_state
 * sg_us_county
@@ -28,6 +28,8 @@ Return the selected OD flows in either temporally aggregated format or daily for
 
 ## od_download_url
 Same as od_extract_data, but returns a download URL and number of records instead of directly returning the csv data. (Corresponding to the Download function in the Explorer).
+
+***
 
 # API Parameters
 
@@ -63,7 +65,7 @@ Indicates the flow direction. Possible values:
 * both: Include both inflow and outflow in the selected ODT cube.
 * intra: Population flows within the selected place. 
 
-## begin end
+## begin & end
 * Available time period for Twitter:  from 01/01/2019 – 12/31/2019, 01/01/2020 – 12/31/2020. 
 * Available time period for SafeGraph:  from 01/01/2019 – 12/31/2019, 01/01/2020 – 02/24/2021. 
 
@@ -76,15 +78,17 @@ Format: south, north, west, east. Two examples:
 * -90,90,-180,180
 
 ## data_type
-Indicate type of data to be downloaded.Only for the operations of od_extract_data and od_download_url
+Indicate type of data to be downloaded. Only for the operations of od_extract_data and od_download_url
 * aggregated
 * daily
 
+***
+
 # API Query Examples 
 
-## od_by_place
+## API: od_by_place
 
-Return the aggregated movement between the selected place and other places. (Corresponding to the Choropleth Map function in the Explorer).
+Return the aggregated movement between the selected place and other places.
 
 http://gis.cas.sc.edu/GeoAnalytics/REST?operation=od_by_place&odt_cube=twitter_od_2020_county&place=12086&begin=01/01/2020&end=01/10/2020&direction=both 
 
@@ -96,6 +100,38 @@ http://gis.cas.sc.edu/GeoAnalytics/REST?operation=od_by_place&odt_cube=sg_od_202
 
 http://gis.cas.sc.edu/GeoAnalytics/REST?operation=od_by_place&odt_cube=twitter_od_2020_country_first_admin&place=USA.41_1&begin=01/01/2020&end=03/10/2020&direction=outflow
 
+## od_daily_movement_by_place
 
+http://gis.cas.sc.edu/GeoAnalytics/REST?operation=od_daily_movement_by_place&odt_cube=twitter_od_2020_county&place=12086&direction=both 
 
+http://gis.cas.sc.edu/GeoAnalytics/REST?operation=od_daily_movement_by_place&odt_cube=twitter_od_2020_county&place=12086&direction=outflow 
+
+http://gis.cas.sc.edu/GeoAnalytics/REST?operation=od_daily_movement_by_place&odt_cube=sg_od_2020_state&place=12&direction=inflow 
+
+http://gis.cas.sc.edu/GeoAnalytics/REST?operation=od_daily_movement_by_place&odt_cube=twitter_od_2019_country&place=USA&direction=intra 
+
+http://gis.cas.sc.edu/GeoAnalytics/REST?operation=od_daily_movement_by_place&odt_cube=sg_od_2020_tract_sc&place=45079002900&direction=intra
+
+http://gis.cas.sc.edu/GeoAnalytics/REST?operation=od_daily_movement_by_place&odt_cube=twitter_od_2020_country&place=ITA&direction=intra
+
+## od_daily_movement 
+
+http://localhost:8080/GeoAnalytics/REST?operation=od_daily_movement&odt_cube=twitter_world_country&begin=11/01/2019&end=03/10/2020
+http://localhost:8080/GeoAnalytics/REST?operation=od_daily_movement&odt_cube=sg_us_county&begin=01/02/2019&end=02/01/2019
+
+## od_extract_data
+
+http://gis.cas.sc.edu/GeoAnalytics/REST?operation=od_extract_data&odt_cube=twitter_od_2019_county&begin=01/01/2019&end=01/10/2019&bbox=20.19346,49.33148,-125.19531,-64.10156&type=aggregated 
+
+http://gis.cas.sc.edu/GeoAnalytics/REST?operation=od_extract_data&odt_cube=twitter_od_2020_country&begin=01/01/2020&end=01/10/2020&bbox=-90,90,-180,180&type=daily 
+
+http://gis.cas.sc.edu/GeoAnalytics/REST?operation=od_extract_data&odt_cube= twitter_od_2020_country_first_admin&begin=01/01/2020&end=03/15/2020&bbox=-90,90,-180,180&type=aggregated 
+
+http://gis.cas.sc.edu/GeoAnalytics/REST?operation=od_extract_data&odt_cube=sg_od_2019_state&begin=12/01/2019&end=12/05/2019&bbox=-90,90,-180,180&type=daily
+
+## od_download_url
+
+http://gis.cas.sc.edu/GeoAnalytics/REST?operation=od_download_url&odt_cube=twitter_od_2020_county&begin=01/01/2020&end=01/10/2020&bbox=20.19346,49.33148,-125.19531,-64.10156&type=daily 
+
+http://gis.cas.sc.edu/GeoAnalytics/REST?operation=od_download_url&odt_cube=twitter_od_2019_county&begin=01/01/2019&end=01/10/2019&bbox=20.19346,49.33148,-125.19531,-64.10156&type=aggregated 
 
