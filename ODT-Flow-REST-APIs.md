@@ -13,8 +13,8 @@ http://gis.cas.sc.edu/GeoAnalytics/REST?operation=od_by_place&odt_cube=sg_od_202
 
 http://gis.cas.sc.edu/GeoAnalytics/REST?operation=od_by_place&odt_cube=twitter_od_2020_country_first_admin&place=USA.41_1&begin=01/01/2020&end=03/10/2020&direction=outflow
 
-## Parameters: 
-## operation: 
+# Parameters
+## operation 
 od_by_place
 ## odt_cube: 
 The ODT data cube to be queried. See the available cubes below. 
@@ -34,9 +34,14 @@ The ODT data cube to be queried. See the available cubes below.
 * twitter_od_2019_county 
 * twitter_od_2020_county
 
-## place: 
-The selected place id for the query. For US county, use five-digit county FIPS as the place id; For US state, use two-digit state FIPS; For world countries/territories, use the ISO code (e.g., USA, ITA).  For world first-level subdivisions, use ISO code (e.g., USA.41_1). 
-## direction: 
+## place
+* The selected place id for the query. 
+* For US county, use five-digit county FIPS as the place id; 
+* For US state, use two-digit state FIPS; 
+* For world countries/territories, use the ISO code (e.g., USA, ITA).  
+* For world countries/territories first-level subdivisions, use ISO code (e.g., USA.41_1). 
+
+## direction 
 Indicates the flow direction. Possible values: 
 * outflow: Population flows from the selected place to other places in the selected ODT cube. 
 * inflow: Population flows from the other places to the selected places in the selected ODT cube. 
