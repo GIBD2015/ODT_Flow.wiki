@@ -13,31 +13,35 @@ http://gis.cas.sc.edu/GeoAnalytics/REST?operation=od_by_place&odt_cube=sg_od_202
 
 http://gis.cas.sc.edu/GeoAnalytics/REST?operation=od_by_place&odt_cube=twitter_od_2020_country_first_admin&place=USA.41_1&begin=01/01/2020&end=03/10/2020&direction=outflow
 
-# REST API Parameters
-## operation 
+# REST APIs
+The **operation **parameter specify the specific API to be called. Each API performs a specific operation such as aggregate the flows for a selected place and download flow data for an interested geographic area. 
 
-The operation parameter specify the specific API to be called. Each API performs a specific operation such as aggregate the flows for a selected place and download flow data for an interested geographic area. 
-
-* od_by_place
+## od_by_place
 Return the aggregated movement between the selected place and other places. (Corresponding to the Choropleth Map function in the Explorer).
 
-* od_daily_movement_by_place
+## od_daily_movement_by_place
 Return the daily inter-unit movements between the selected units and other units or the selected unit’s daily intra-unit movements. 
 (Corresponding to the Daily Cross-unit Movements function in the Explorer).
 
-* od_daily_movement
+## od_daily_movement
 Return the daily movements for all places of a specific geographic level.
 Supported geographic levels for this operation: 
 
-o	sg_us_state
-o	sg_us_county
-o	twitter_us_state
-o	twitter_world_country
-o	twitter_world_first_admin
+* sg_us_state
+* sg_us_county
+* twitter_us_state
+* twitter_world_country
+* twitter_world_first_admin
 
-o	SafeGraph data from 01/01/2019 to 02/24/2021
-o	Twitter data from 01/01/2019 to 12/31/2020
+* SafeGraph data from 01/01/2019 to 02/24/2021
+* Twitter data from 01/01/2019 to 12/31/2020
 
+## od_extract_data
+
+Return the selected OD flows in either temporally aggregated format or daily format. The study area can be specified by a bbox.  For daily flows, the days selected need be less than 30. (Corresponding to the Download function in the Explorer).
+
+## od_download_url
+Same as od_extract_data, but returns a download URL and number of records instead of directly returning the csv data. (Corresponding to the Download function in the Explorer).
 
 ## odt_cube 
 The ODT data cube to be queried. See the available cubes below. sg indicates SafeGraph-derived population flows, twitter indicates Twitter-derived population flows. 
@@ -74,6 +78,7 @@ Indicates the flow direction. Possible values:
 ## begin end
 * Available time period for Twitter:  from 01/01/2019 – 12/31/2019, 01/01/2020 – 12/31/2020. 
 * Available time period for SafeGraph:  from 01/01/2019 – 12/31/2019, 01/01/2020 – 02/24/2021. 
+
 Make sure the date selection is consistent with the year in the odt_cube. 
 
 ## bbox 
