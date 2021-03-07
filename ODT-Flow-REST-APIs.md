@@ -15,12 +15,16 @@ http://gis.cas.sc.edu/GeoAnalytics/REST?operation=od_by_place&odt_cube=twitter_o
 
 # REST API Parameters
 ## operation 
+
 The operation parameter specify the specific API to be called. Each API performs a specific operation such as aggregate the flows for a selected place and download flow data for an interested geographic area. 
+
 * od_by_place
 Return the aggregated movement between the selected place and other places. (Corresponding to the Choropleth Map function in the Explorer).
+
 * od_daily_movement_by_place
 Return the daily inter-unit movements between the selected units and other units or the selected unit’s daily intra-unit movements. 
 (Corresponding to the Daily Cross-unit Movements function in the Explorer).
+
 * od_daily_movement
 Return the daily movements for all places of a specific geographic level.
 Supported geographic levels for this operation: 
