@@ -1,6 +1,6 @@
 
 # REST APIs
-The API is specified in the operation parameter in the API call (see examples below). Each API performs a specific task such as aggregate the flows for a selected place and download flow data for an interested geographic area. 
+Each API performs a specific task such as aggregate the flows for a selected place and download flow data for an interested geographic area. The API is specified in the **operation ** parameter in the API query(see examples below). 
 
 ## od_by_place
 Return the aggregated movement between the selected place and other places. (Corresponding to the Choropleth Map function in the Explorer).
