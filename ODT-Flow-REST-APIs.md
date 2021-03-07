@@ -18,28 +18,21 @@ http://gis.cas.sc.edu/GeoAnalytics/REST?operation=od_by_place&odt_cube=twitter_o
 od_by_place
 ## odt_cube: 
 The ODT data cube to be queried. See the available cubes below. 
-	sg_od_2019_state
-	sg_od_2020_state
-	sg_od_2021_state
+* sg_od_2019_state
+* sg_od_2020_state
+* sg_od_2021_state
+* sg_od_2019_county 
+* sg_od_2020_county 
+* sg_od_2021_county 
 
-	sg_od_2019_county 
-	sg_od_2020_county 
-	sg_od_2021_county 
-	sg_od_2019_tract_tx
-	sg_od_2020_tract_tx
-	sg_od_2021_tract_tx
-	sg_od_2019_tract_sc
-	sg_od_2020_tract_sc
-	sg_od_2021_tract_sc
-
-	twitter_od_2019_country
-	twitter_od_2020_country
-	twitter_od_2019_country_first_admin
-	twitter_od_2020_country_first_admin
-	twitter_od_2019_state
-	twitter_od_2020_state
-	twitter_od_2019_county 
-	twitter_od_2020_county
+* twitter_od_2019_country
+* twitter_od_2020_country
+* twitter_od_2019_country_first_admin
+* twitter_od_2020_country_first_admin
+* twitter_od_2019_state
+* twitter_od_2020_state
+* twitter_od_2019_county 
+* twitter_od_2020_county
 
 ## place: 
 The selected place id for the query. For US county, use five-digit county FIPS as the place id; For US state, use two-digit state FIPS; For world countries/territories, use the ISO code (e.g., USA, ITA).  For world first-level subdivisions, use ISO code (e.g., USA.41_1). 
