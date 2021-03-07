@@ -72,8 +72,8 @@ Indicates the flow direction. Possible values:
 * intra: Population flows within the selected place. 
 
 ## begin end
-Available time period for Twitter:  from 01/01/2019 – 12/31/2019, 01/01/2020 – 12/31/2020. 
-Available time period for SafeGraph:  from 01/01/2019 – 12/31/2019, 01/01/2020 – 02/24/2021. 
+* Available time period for Twitter:  from 01/01/2019 – 12/31/2019, 01/01/2020 – 12/31/2020. 
+* Available time period for SafeGraph:  from 01/01/2019 – 12/31/2019, 01/01/2020 – 02/24/2021. 
 Make sure the date selection is consistent with the year in the odt_cube. 
 
 ## bbox 
