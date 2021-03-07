@@ -1,5 +1,6 @@
 
-**od_by_place**
+## **od_by_place**
+
 Return the aggregated movement between the selected place and other places. (Corresponding to the Choropleth Map function in the Explorer).
 
 http://gis.cas.sc.edu/GeoAnalytics/REST?operation=od_by_place&odt_cube=twitter_od_2020_county&place=12086&begin=01/01/2020&end=01/10/2020&direction=both 
