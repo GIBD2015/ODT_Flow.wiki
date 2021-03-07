@@ -16,7 +16,7 @@ http://gis.cas.sc.edu/GeoAnalytics/REST?operation=od_by_place&odt_cube=twitter_o
 # Parameters
 ## operation 
 od_by_place
-## odt_cube: 
+## odt_cube 
 The ODT data cube to be queried. See the available cubes below. sg indicates SafeGraph-derived population flows, twitter indicates Twitter-derived population flows. 
 * sg_od_2019_state
 * sg_od_2020_state
@@ -47,4 +47,25 @@ Indicates the flow direction. Possible values:
 * inflow: Population flows from the other places to the selected places in the selected ODT cube. 
 * both: Include both inflow and outflow in the selected ODT cube.
 * intra: Population flows within the selected place. 
+
+## begin end
+Available time period for Twitter:  from 01/01/2019 – 12/31/2019, 01/01/2020 – 12/31/2020. 
+Available time period for SafeGraph:  from 01/01/2019 – 12/31/2019, 01/01/2020 – 02/24/2021. 
+Make sure the date selection is consistent with the year in the odt_cube. 
+
+## bbox 
+Specify the area of interest. Only for the operations of od_extract_data and od_download_url
+Format: south, north, west, east. Two examples: 
+* 20.193,49.331,-125.195,-64.101
+* -90,90,-180,180
+
+## data_type
+Indicate type of data to be downloaded.Only for the operations of od_extract_data and od_download_url
+* aggregated
+* daily
+
+
+
+
+
 
