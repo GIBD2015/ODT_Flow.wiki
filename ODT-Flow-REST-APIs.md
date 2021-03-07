@@ -13,9 +13,28 @@ http://gis.cas.sc.edu/GeoAnalytics/REST?operation=od_by_place&odt_cube=sg_od_202
 
 http://gis.cas.sc.edu/GeoAnalytics/REST?operation=od_by_place&odt_cube=twitter_od_2020_country_first_admin&place=USA.41_1&begin=01/01/2020&end=03/10/2020&direction=outflow
 
-# Parameters
+# REST API Parameters
 ## operation 
-od_by_place
+The operation parameter specify the specific API to be called. Each API performs a specific operation such as aggregate the flows for a selected place and download flow data for an interested geographic area. 
+* od_by_place
+Return the aggregated movement between the selected place and other places. (Corresponding to the Choropleth Map function in the Explorer).
+* od_daily_movement_by_place
+Return the daily inter-unit movements between the selected units and other units or the selected unit’s daily intra-unit movements. 
+(Corresponding to the Daily Cross-unit Movements function in the Explorer).
+* od_daily_movement
+Return the daily movements for all places of a specific geographic level.
+Supported geographic levels for this operation: 
+
+o	sg_us_state
+o	sg_us_county
+o	twitter_us_state
+o	twitter_world_country
+o	twitter_world_first_admin
+
+o	SafeGraph data from 01/01/2019 to 02/24/2021
+o	Twitter data from 01/01/2019 to 12/31/2020
+
+
 ## odt_cube 
 The ODT data cube to be queried. See the available cubes below. sg indicates SafeGraph-derived population flows, twitter indicates Twitter-derived population flows. 
 * sg_od_2019_state
