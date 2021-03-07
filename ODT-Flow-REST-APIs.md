@@ -2,14 +2,14 @@
 # REST APIs
 Each API performs a specific task such as aggregate the flows for a selected place and download flow data for an interested geographic area. The API is specified in the **operation ** parameter in the API query(see examples below). 
 
-## od_by_place
+## API: od_by_place
 Return the aggregated movement between the selected place and other places. (Corresponding to the Choropleth Map function in the Explorer).
 
-## od_daily_movement_by_place
+## API od_daily_movement_by_place
 Return the daily inter-unit movements between the selected units and other units or the selected unit’s daily intra-unit movements. 
 (Corresponding to the Daily Cross-unit Movements function in the Explorer).
 
-## od_daily_movement
+## API: od_daily_movement
 Return the daily movements for all places of a specific geographic level (currently return intra movement).
 Supported geographic levels (odt_cube) and time periods for this API include:
 
@@ -22,11 +22,11 @@ Supported geographic levels (odt_cube) and time periods for this API include:
 * SafeGraph data from 01/01/2019 to 02/24/2021
 * Twitter data from 01/01/2019 to 12/31/2020
 
-## od_extract_data
+## API: od_extract_data
 
 Return the selected OD flows in either temporally aggregated format or daily format. The study area can be specified by a bbox.  For daily flows, the days selected need be less than 30. (Corresponding to the Download function in the Explorer).
 
-## od_download_url
+## API: od_download_url
 Same as od_extract_data, but returns a download URL and number of records instead of directly returning the csv data. (Corresponding to the Download function in the Explorer).
 
 ***
@@ -86,7 +86,7 @@ Indicate type of data to be downloaded. Only for the operations of od_extract_da
 
 # API Query Examples 
 
-## API: od_by_place
+## od_by_place
 
 Return the aggregated movement between the selected place and other places.
 
